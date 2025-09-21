@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pembelajaran Trialogical • Panduan Satu Halaman</title>
+  <meta name="description" content="Laman satu halaman moden yang memperkenalkan Pembelajaran Trialogical: konsep, model proses generik, dan alat untuk pendidik." />
+  <style>
+    :root{
+      --bg:#0f172a;          /* slate-900 */
+      --card:#0b1226;        /* deep slate */
+      --muted:#94a3b8;       /* slate-400 */
+      --brand:#22c55e;       /* emerald-500 */
+      --brand-2:#06b6d4;     /* cyan-500 */
+      --text:#e2e8f0;        /* slate-200 */
+      --ring:rgba(34,197,94,.35);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0}
+    body{
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Inter, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+      background: radial-gradient(1200px 800px at 10% 0%, #052e1b 0%, var(--bg) 45%),
+                  radial-gradient(1200px 800px at 90% -10%, #06253b 0%, var(--bg) 50%);
+      color: var(--text);
+      line-height:1.7;
+    }
+    a{color:var(--brand)}
+    .container{max-width:1100px;margin-inline:auto;padding:24px}
+    header{position:sticky;top:0;backdrop-filter: blur(8px);background: rgba(15,23,42,.7);border-bottom:1px solid #1f2937;z-index:10}
+    nav{display:flex;gap:14px;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:10px;align-items:center;font-weight:700}
+    .brand-badge{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;box-shadow:0 0 0 6px rgba(34,197,94,.08)}
+    .brand-badge svg{width:18px;height:18px;fill:white}
+    .navlinks a{padding:8px 10px;border-radius:10px;color:var(--text);text-decoration:none;font-size:.95rem}
+    .navlinks a:hover{background:#111827}
+
+    .hero{padding:56px 0 24px}
+    h1{font-size: clamp(1.6rem, 2.4vw + 1rem, 2.8rem);line-height:1.2;margin:0}
+    .subtitle{color:var(--muted);max-width:780px;margin-top:10px}
+    .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+    .tag{font-size:.85rem;border:1px solid #1f2937;color:#cbd5e1;padding:6px 10px;border-radius:999px;background:#0b1226}
+
+    section{padding:24px 0;border-top:1px solid #1f2937;margin-top:12px}
+    h2{font-size: clamp(1.2rem, 1.2vw + .9rem, 1.8rem);margin:0 0 10px}
+    h3{margin:0 0 10px;font-size:1.05rem}
+    p{margin:8px 0}
+
+    .grid{display:grid;gap:16px}
+    @media(min-width:720px){.grid.cols-3{grid-template-columns:repeat(3,1fr)}.grid.cols-2{grid-template-columns:repeat(2,1fr)}}
+    .card{background:var(--card);border:1px solid #1f2937;border-radius:16px;padding:16px}
+    .muted{color:var(--muted)}
+    .list{margin:10px 0 0 18px}
+
+    .steps{display:grid;gap:12px}
+    .step{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start}
+    .bullet{width:28px;height:28px;border-radius:999px;display:grid;place-items:center;color:#052e1b;font-weight:700;background:linear-gradient(135deg,var(--brand),var(--brand-2));box-shadow:0 0 0 6px var(--ring)}
+
+    table{width:100%;border-collapse:collapse;overflow:hidden;border-radius:12px;border:1px solid #1f2937;background:var(--card)}
+    th,td{padding:10px 12px;text-align:left;border-bottom:1px solid #1f2937}
+    th{background:#0d142a;font-weight:700}
+
+    footer{padding:26px 0;color:#9ca3af;border-top:1px solid #1f2937;margin-top:22px}
+
+    .row{display:flex;gap:10px;flex-wrap:wrap}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;border:1px solid #1f2937;background:#0b1226;color:#e5e7eb;text-decoration:none}
+    .btn:hover{background:#101729}
+    .accent{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#052e1b;font-weight:700;border:0}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav aria-label="Utama">
+        <div class="brand">
+          <span class="brand-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.5 6 6.5.9-4.7 4.6 1.1 6.5L12 17.8 5.6 20l1.1-6.5L2 8.9 8.5 8z"/></svg>
+          </span>
+          <span>Pembelajaran Trialogical</span>
+        </div>
+        <div class="navlinks">
+          <a href="#intro">Pengenalan</a>
+          <a href="#konsep">Konsep</a>
+          <a href="#model">Model</a>
+          <a href="#alat">Alat</a>
+          <a href="#rancang">Rancangan PdP</a>
+          <a href="#rubrik">Rubrik</a>
+          <a href="#inovasi">Inovasi</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="intro">
+      <h1>Pengenalan kepada Pembelajaran Trialogical (TL)</h1>
+      <p class="subtitle">Pembelajaran Trialogical menekankan penciptaan kolaboratif <em>objek pengetahuan</em>—artefak konkrit seperti modul, garis panduan, prototaip, dokumen atau aset digital—dengan mengintegrasi pembelajaran <strong>individu</strong>, <strong>dialogikal</strong> (kumpulan) dan <strong>trialogikal</strong> (berorientasikan objek serta bernilai komuniti).</p>
+      <div class="tags" aria-label="Ciri utama">
+        <span class="tag">Berorientasi Produk</span>
+        <span class="tag">Kolaboratif</span>
+        <span class="tag">Iteratif & Reflektif</span>
+        <span class="tag">Boleh Guna Semula</span>
+      </div>
+      <div class="row" style="margin-top:16px">
+        <a class="btn accent" href="#model">Lihat Model</a>
+        <a class="btn" href="#alat">Lihat Alat</a>
+      </div>
+    </section>
+
+    <section id="konsep">
+      <h2>Konsep Pemikiran Trialogical</h2>
+      <div class="grid cols-3">
+        <div class="card"><h3>Fokus pada Objek Pengetahuan</h3><p class="muted">Hasil yang mempunyai spesifikasi, versi dan nilai konteks (cth. SOP, kit PdP, rubrik, set data, kod, infografik).</p></div>
+        <div class="card"><h3>Kitaran Iteratif</h3><p class="muted">Draf → semak → refleksi → tambah baik → dimuktamad → guna semula, dengan rasional yang didokumen.</p></div>
+        <div class="card"><h3>Ekosistem Komuniti</h3><p class="muted">Melibatkan pelajar, pendidik, rakan industri/komuniti dan pengguna akhir sebagai pemegang taruh.</p></div>
+      </div>
+      <div class="grid cols-3" style="margin-top:16px">
+        <div class="card"><h3>Transparensi & Pempersisan</h3><p class="muted">Jejak perubahan, rasional keputusan dan bukti untuk menyokong pembelajaran meta.</p></div>
+        <div class="card"><h3>Penilaian Autentik</h3><p class="muted">Menilai proses dan produk: kualiti, kegunaan, impak dan kebolehgunaan semula.</p></div>
+        <div class="card"><h3>Etika & Kebolehcapaian</h3><p class="muted">Patuhi hak cipta, sitasi, privasi dan garis panduan kebolehcapaian.</p></div>
+      </div>
+    </section>
+
+    <section id="model">
+      <h2>Model Generik Proses Pembelajaran Trialogical</h2>
+      <div class="steps" aria-label="Enam fasa">
+        <div class="step"><div class="bullet">1</div><div><strong>Explicating Real Purpose and Need</strong><br/><span class="muted">Kenal pasti isu sebenar, pengguna sasaran, kriteria kejayaan dan skop artefak.</span></div></div>
+        <div class="step"><div class="bullet">2</div><div><strong>Framing</strong><br/><span class="muted">Tetapkan peranan, garis masa, sumber, standard kualiti dan rantaian alat.</span></div></div>
+        <div class="step"><div class="bullet">3</div><div><strong>Drafting and Versioning</strong><br/><span class="muted">Bina prototaip/draf; simpan sejarah versi dengan justifikasi dan bukti ujian.</span></div></div>
+        <div class="step"><div class="bullet">4</div><div><strong>Examining and Reflecting On</strong><br/><span class="muted">Semakan rakan sebaya, ujian kebolehgunaan, refleksi individu/kumpulan dan wacana dapatan.</span></div></div>
+        <div class="step"><div class="bullet">5</div><div><strong>Finalising and Specifying</strong><br/><span class="muted">Terbit spesifikasi, panduan pengguna dan dokumentasi akhir.</span></div></div>
+        <div class="step"><div class="bullet">6</div><div><strong>Reusing</strong><br/><span class="muted">Skalakan dan adaptasi dalam konteks baharu; rekod adaptasi dan impak.</span></div></div>
+      </div>
+    </section>
+
+    <section id="alat">
+      <h2>Alat-alat untuk Pembelajaran Trialogical</h2>
+      <div class="grid cols-3">
+        <div class="card"><h3>Penghasilan Dokumen</h3><ul class="list">
+          <li>Google Docs · Microsoft Word</li>
+          <li>Overleaf (penulisan akademik)</li>
+          <li>Notion · Obsidian (wiki pasukan)</li>
+        </ul></div>
+        <div class="card"><h3>Kolaborasi Visual</h3><ul class="list">
+          <li>Miro · Mural · Padlet</li>
+          <li>Figma · Canva · FigJam</li>
+        </ul></div>
+        <div class="card"><h3>Pengurusan Projek</h3><ul class="list">
+          <li>Trello · Asana · Jira</li>
+          <li>Google Classroom · Moodle</li>
+        </ul></div>
+        <div class="card"><h3>Pempersisan & Repositori</h3><ul class="list">
+          <li>GitHub · GitLab</li>
+          <li>Google Drive (sejarah versi)</li>
+          <li>OSF (Open Science Framework)</li>
+        </ul></div>
+        <div class="card"><h3>Penilaian & Maklum Balas</h3><ul class="list">
+          <li>Google Forms · Microsoft Forms</li>
+          <li>Peergrade · Edpuzzle</li>
+        </ul></div>
+        <div class="card"><h3>Penyebaran</h3><ul class="list">
+          <li>Google Sites · GitHub Pages</li>
+          <li>Zenodo (DOI untuk artefak)</li>
+          <li>Slides · Loom (demo)</li>
+        </ul></div>
+      </div>
+    </section>
+
+    <section id="rancang">
+      <h2>Rancangan PdP: Contoh Pelaksanaan 4–6 Minggu</h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <h3>Hasil Pembelajaran</h3>
+          <ul class="list">
+            <li>Menghasilkan <em>Kit PdP Digital</em> yang sejajar dengan topik kursus.</li>
+            <li>Mendokumen proses berpemversian dan rasional reka bentuk.</li>
+            <li>Menjalankan ujian pengguna dan menulis refleksi.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Strategi Pedagogi</h3>
+          <ul class="list">
+            <li>Studio-based learning dengan krit & demonstrasi mingguan.</li>
+            <li>Semakan rakan sebaya berstruktur menggunakan rubrik ringkas.</li>
+            <li>Sandaran teori: Konstruktivisme, CDIO, Penilaian Autentik.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid cols-2" style="margin-top:12px">
+        <div class="card">
+          <h3>Aliran Mingguan</h3>
+          <ol class="list">
+            <li><strong>M1:</strong> Takrif masalah & pengguna; draf pelan projek.</li>
+            <li><strong>M2:</strong> Draf artefak v0.1; tetapkan kriteria kualiti.</li>
+            <li><strong>M3:</strong> Ujian dalaman; semakan rakan sebaya.</li>
+            <li><strong>M4:</strong> Iterasi v0.2; dokumentasi perubahan.</li>
+            <li><strong>M5:</strong> Ujian pengguna; refleksi.</li>
+            <li><strong>M6:</strong> Rilis v1.0; spesifikasi & panduan pengguna.</li>
+          </ol>
+        </div>
+        <div class="card">
+          <h3>Bukti Pembelajaran (Artefak)</h3>
+          <ul class="list">
+            <li>Repositori/folder projek (struktur + log versi).</li>
+            <li>Kit PdP (template, bahan, panduan).</li>
+            <li>Laporan UAT (temu bual/borang + analisis ringkas).</li>
+            <li>Refleksi individu & kumpulan (500–800 patah perkataan).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="rubrik">
+      <h2>Rubrik Ringkas Projek Trialogical</h2>
+      <table aria-label="Rubrik">
+        <thead>
+          <tr><th>Dimensi</th><th>Indikator Utama</th><th>Skor (1–4)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Kualiti Artefak</td><td>Jelas, berfungsi, relevan konteks, dokumentasi memadai.</td><td>1 2 3 4</td></tr>
+          <tr><td>Proses & Pempersisan</td><td>Log versi, rasional perubahan, bukti iterasi.</td><td>1 2 3 4</td></tr>
+          <tr><td>Kolaborasi</td><td>Peranan seimbang, sumbangan telus, respons terhadap maklum balas.</td><td>1 2 3 4</td></tr>
+          <tr><td>Ujian Pengguna</td><td>Reka bentuk ujian, data ringkas, tindakan susulan.</td><td>1 2 3 4</td></tr>
+          <tr><td>Refleksi</td><td>Wawasan kritikal, pembelajaran meta, perancangan seterusnya.</td><td>1 2 3 4</td></tr>
+        </tbody>
+      </table>
+      <p class="muted">Contoh pemberat: 30% artefak, 25% proses, 20% kolaborasi, 15% ujian pengguna, 10% refleksi (ubah ikut kursus).</p>
+    </section>
+
+    <section id="inovasi">
+      <h2>Contoh Inovasi (Model Trialogical)</h2>
+      <div class="card">
+        <h3>“e‑SimBah” – Kit Simpulan Bahasa Digital</h3>
+        <p class="muted">Kit PdP gamifikasi Bahasa Melayu yang dibangunkan oleh guru pelatih menggunakan model Trialogical. Membantu murid mempelajari simpulan bahasa melalui aktiviti kolaboratif berasaskan cabaran.</p>
+        <ul class="list">
+          <li><strong>Explicating Real Purpose and Need:</strong> Menangani kesukaran murid mengingat simpulan bahasa dalam konteks autentik.</li>
+          <li><strong>Framing:</strong> Mentakrif kit digital gamifikasi yang mesra pengguna untuk murid Tahap 2.</li>
+          <li><strong>Drafting and Versioning:</strong> Bina prototaip awal di Quizizz/Genially; iterasi berdasarkan maklum balas penyelia.</li>
+          <li><strong>Examining and Reflecting On:</strong> Jalankan ujian pengguna; analisis dapatan untuk memperhalus item dan visual.</li>
+          <li><strong>Finalising and Specifying:</strong> Terbitkan kit dengan panduan guru, arahan permainan dan ringkasan keberkesanan.</li>
+          <li><strong>Reusing:</strong> Kongsi melalui Google Classroom dan laman sekolah; adaptasi untuk topik baharu.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Rujukan Lanjut</h2>
+      <p class="muted">Kata kunci cadangan: <em>trialogical learning, knowledge creation, knowledge objects, design‑based learning, knowledge practices</em>. Tambah rujukan institusi sendiri mengikut gaya APA apabila diperlukan.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="row">
+        <span>© 2025 Pembelajaran Trialogical • v2.0</span>
+        <a class="btn" href="#intro">Kembali ke atas ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
